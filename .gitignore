@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+apostas_salvas.db
+.ipynb_checkpoints/
